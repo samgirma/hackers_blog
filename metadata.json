@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Blog Platform",
+  "description": "A modern, responsive blogging application with a simulated backend. Features AI-assisted writing, markdown support, and persistent local storage to mimic a database.",
+  "requestFramePermissions": []
+}
